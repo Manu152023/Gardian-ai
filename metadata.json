@@ -1,0 +1,6 @@
+{
+  "name": "Guardian AI",
+  "description": "An AI-powered personal safety intelligence platform that predicts, detects, and coordinates emergency responses using multimodal sensor fusion and secure local intelligence.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
